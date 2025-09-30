@@ -1,0 +1,65 @@
+header{
+    background-color: lightblue;
+    width: auto;
+    margin-bottom: 10px;
+    padding:0;
+    text-align: center;
+}
+
+header, nav, article, aside, footer {
+    border: 1px blue;
+    padding: 10px;
+    margin: 5px;
+}
+
+nav{
+    background-color: rgb(63, 176, 221);
+    width: auto;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+a{
+    color: whitesmoke;
+}
+
+section{
+    background-color: rgb(207, 221, 252);
+    width: 60%;
+    padding: 10px;
+    float:left;
+}
+
+h2, h3{
+    align-items: center;
+    background-color: rgb(117, 123, 206);
+    width: auto;
+    text-align: center;
+    color:antiquewhite;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-content: center;
+}
+
+aside{
+    float: right;
+    width: 35%;
+    padding-bottom: 60px;
+    min-height:60px;
+    background-color: rgb(207, 221, 252);
+    text-align: center;
+}
+
+h2, h3, p{
+    font-size: 20px;
+}
+
+footer {
+    background: lightblue;
+    clear: both;
+    text-align: center;
+}
